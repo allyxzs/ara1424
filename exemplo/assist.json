@@ -1,0 +1,8 @@
+{
+  "mu_km3_s2": 398600.4418,
+  "planet_radius_km": 6371,
+  "v_inf_km_s": 6,
+  "periapsis_alt_km": 500,
+  "planet_velocity_km_s": 29.78,
+  "incoming_angle_deg": 120
+}
